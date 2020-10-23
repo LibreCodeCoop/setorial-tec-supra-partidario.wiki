@@ -1,0 +1,1 @@
+Carta aberta a universidades (reitorias, cursos, procuradorias-gerais, sindicatos e associações estudantis)
