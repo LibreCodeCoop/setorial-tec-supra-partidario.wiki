@@ -1,0 +1,1 @@
+Carta aberta a candidatos sobre o emprego de SL em seus mandatos.
