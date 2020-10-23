@@ -1,0 +1,1 @@
+Carta aberta aos candidatos à prefeitura do país em 2020
